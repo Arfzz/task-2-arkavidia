@@ -1,0 +1,26 @@
+# Raw competition data & heavy caches (do not commit 1.6GB images or weights)
+data/
+Fenomena/
+cache/embeddings/
+cache/clusters/contact_sheets/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+*.tar.gz
+
+# Python / Notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
